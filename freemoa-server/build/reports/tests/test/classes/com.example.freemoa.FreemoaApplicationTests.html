@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - FreemoaApplicationTests</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>FreemoaApplicationTests</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.example.freemoa.html">com.example.freemoa</a> &gt; FreemoaApplicationTests</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.659s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">contextLoads()</td>
+<td class="success">0.659s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>20:09:02.435 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.freemoa.FreemoaApplicationTests]: FreemoaApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+20:09:02.621 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.freemoa.FreemoaApplication for test class com.example.freemoa.FreemoaApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.15)
+
+2026-06-18T20:09:03.393+09:00  INFO 26078 --- [    Test worker] c.e.freemoa.FreemoaApplicationTests      : Starting FreemoaApplicationTests using Java 17.0.3.1 with PID 26078 (started by noflue in /Users/noflue/Project/Freemoa/freemoa-server)
+2026-06-18T20:09:03.395+09:00  INFO 26078 --- [    Test worker] c.e.freemoa.FreemoaApplicationTests      : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-06-18T20:09:05.006+09:00  INFO 26078 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-18T20:09:05.119+09:00  INFO 26078 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 95 ms. Found 5 JPA repository interfaces.
+2026-06-18T20:09:06.018+09:00  INFO 26078 --- [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-18T20:09:06.073+09:00  INFO 26078 --- [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-06-18T20:09:06.156+09:00  INFO 26078 --- [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-18T20:09:06.484+09:00  INFO 26078 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-18T20:09:06.527+09:00  INFO 26078 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-18T20:09:06.609+09:00  INFO 26078 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@37d3aa8c
+2026-06-18T20:09:06.611+09:00  INFO 26078 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-18T20:09:06.681+09:00  INFO 26078 --- [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 12.3.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-18T20:09:08.100+09:00  INFO 26078 --- [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    alter table if exists developer_profiles 
+       drop 
+       foreign key if exists FK84acli7jcbsxp7eu3lsms7xvn
+Hibernate: 
+    alter table if exists developer_search_tags 
+       drop 
+       foreign key if exists FKn5k0macgb0rxud8dix4fohk9p
+Hibernate: 
+    alter table if exists onsite_application_details 
+       drop 
+       foreign key if exists FKiq8dn3ecmp8cxhiadafdv5xt
+Hibernate: 
+    alter table if exists outsourcing_application_details 
+       drop 
+       foreign key if exists FKostm8eysss6c4tle1q1sjmcu3
+Hibernate: 
+    alter table if exists project 
+       drop 
+       foreign key if exists FKevrtasibgne2jpbfw9d9c0bkj
+Hibernate: 
+    alter table if exists project_applications 
+       drop 
+       foreign key if exists FK146yqqd8lgywrj0g3xhey8lq6
+Hibernate: 
+    alter table if exists project_applications 
+       drop 
+       foreign key if exists FK79ms8s6l5dy4q7jxhc48315s3
+Hibernate: 
+    alter table if exists project_fields 
+       drop 
+       foreign key if exists FKtq4a61wgr87p6r5csvvgsqsq3
+Hibernate: 
+    alter table if exists project_skill 
+       drop 
+       foreign key if exists FKqufv40gmkhn3vuo9opfumexss
+Hibernate: 
+    alter table if exists users 
+       drop 
+       foreign key if exists FKp56c1712k691lhsyewcssf40f
+Hibernate: 
+    drop table if exists developer_profiles
+Hibernate: 
+    drop table if exists developer_search_tags
+Hibernate: 
+    drop table if exists onsite_application_details
+Hibernate: 
+    drop table if exists outsourcing_application_details
+Hibernate: 
+    drop table if exists project
+Hibernate: 
+    drop table if exists project_applications
+Hibernate: 
+    drop table if exists project_fields
+Hibernate: 
+    drop table if exists project_skill
+Hibernate: 
+    drop table if exists roles
+Hibernate: 
+    drop table if exists users
+Hibernate: 
+    create table developer_profiles (
+        business_year integer,
+        is_available bit,
+        is_resident_available bit,
+        created_at datetime(6),
+        updated_at datetime(6),
+        user_id bigint not null,
+        business_type varchar(255),
+        profile_image_url varchar(255),
+        introduction longtext,
+        primary key (user_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table developer_search_tags (
+        sort_order integer,
+        developer_id bigint,
+        developer_search_tag_id bigint not null auto_increment,
+        tag varchar(255),
+        primary key (developer_search_tag_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table onsite_application_details (
+        proposed_amount integer,
+        work_duration_days integer,
+        application_id bigint not null,
+        primary key (application_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table outsourcing_application_details (
+        headcount integer,
+        wage_per_person integer,
+        application_id bigint not null,
+        career_level varchar(255),
+        skill_type varchar(255),
+        primary key (application_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table project (
+        applicant_count integer,
+        budget integer,
+        deadline date,
+        expected_days integer,
+        client_id bigint,
+        created_at datetime(6),
+        project_id bigint not null auto_increment,
+        updated_at datetime(6),
+        meeting_region_text varchar(255),
+        planning_status varchar(255),
+        title varchar(255),
+        description longtext,
+        employment_type enum ('ONSITE','OUTSOURCING'),
+        work_description longtext,
+        primary key (project_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table project_applications (
+        application_id bigint not null auto_increment,
+        applied_at datetime(6),
+        developer_id bigint,
+        project_id bigint,
+        updated_at datetime(6),
+        application_content longtext,
+        primary key (application_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table project_fields (
+        sort_order integer,
+        project_field_id bigint not null auto_increment,
+        project_id bigint,
+        field_name varchar(255),
+        primary key (project_field_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table project_skill (
+        project_id bigint,
+        project_skill_id bigint not null auto_increment,
+        skill_name varchar(255),
+        primary key (project_skill_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table roles (
+        role_id bigint not null auto_increment,
+        role_code varchar(255) not null,
+        role_name varchar(255) not null,
+        primary key (role_id)
+    ) engine=InnoDB
+Hibernate: 
+    create table users (
+        created_at datetime(6),
+        role_id bigint,
+        updated_at datetime(6),
+        user_id bigint not null auto_increment,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        password varchar(255) not null,
+        primary key (user_id)
+    ) engine=InnoDB
+Hibernate: 
+    alter table if exists project_applications 
+       add constraint UKn2t7ysujvxpjtlnq6mwdhof6k unique (project_id, developer_id)
+Hibernate: 
+    alter table if exists roles 
+       add constraint UK949pwsnk7kxk0px0tbj3r3web unique (role_code)
+Hibernate: 
+    alter table if exists users 
+       add constraint UK6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: 
+    alter table if exists developer_profiles 
+       add constraint FK84acli7jcbsxp7eu3lsms7xvn 
+       foreign key (user_id) 
+       references users (user_id)
+Hibernate: 
+    alter table if exists developer_search_tags 
+       add constraint FKn5k0macgb0rxud8dix4fohk9p 
+       foreign key (developer_id) 
+       references developer_profiles (user_id)
+Hibernate: 
+    alter table if exists onsite_application_details 
+       add constraint FKiq8dn3ecmp8cxhiadafdv5xt 
+       foreign key (application_id) 
+       references project_applications (application_id)
+Hibernate: 
+    alter table if exists outsourcing_application_details 
+       add constraint FKostm8eysss6c4tle1q1sjmcu3 
+       foreign key (application_id) 
+       references project_applications (application_id)
+Hibernate: 
+    alter table if exists project 
+       add constraint FKevrtasibgne2jpbfw9d9c0bkj 
+       foreign key (client_id) 
+       references users (user_id)
+Hibernate: 
+    alter table if exists project_applications 
+       add constraint FK146yqqd8lgywrj0g3xhey8lq6 
+       foreign key (developer_id) 
+       references users (user_id)
+Hibernate: 
+    alter table if exists project_applications 
+       add constraint FK79ms8s6l5dy4q7jxhc48315s3 
+       foreign key (project_id) 
+       references project (project_id)
+Hibernate: 
+    alter table if exists project_fields 
+       add constraint FKtq4a61wgr87p6r5csvvgsqsq3 
+       foreign key (project_id) 
+       references project (project_id)
+Hibernate: 
+    alter table if exists project_skill 
+       add constraint FKqufv40gmkhn3vuo9opfumexss 
+       foreign key (project_id) 
+       references project (project_id)
+Hibernate: 
+    alter table if exists users 
+       add constraint FKp56c1712k691lhsyewcssf40f 
+       foreign key (role_id) 
+       references roles (role_id)
+2026-06-18T20:09:09.408+09:00  INFO 26078 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-18T20:09:10.886+09:00  WARN 26078 --- [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-18T20:09:11.310+09:00  WARN 26078 --- [    Test worker] o.s.w.s.resource.ResourceHandlerUtils    : Appended trailing slash to static resource location: file:///Users/noflue/Project/Freemoa/freemoa-server/uploads/
+2026-06-18T20:09:11.560+09:00  INFO 26078 --- [    Test worker] c.e.freemoa.FreemoaApplicationTests      : Started FreemoaApplicationTests in 8.7 seconds (process running for 10.58)
+========== 더미 데이터 입력 시작 ==========
+Hibernate: 
+    select
+        r1_0.role_id,
+        r1_0.role_code,
+        r1_0.role_name 
+    from
+        roles r1_0 
+    where
+        r1_0.role_code=?
+Hibernate: 
+    insert 
+    into
+        roles
+        (role_code, role_name) 
+    values
+        (?, ?)
+Hibernate: 
+    select
+        r1_0.role_id,
+        r1_0.role_code,
+        r1_0.role_name 
+    from
+        roles r1_0 
+    where
+        r1_0.role_code=?
+Hibernate: 
+    insert 
+    into
+        roles
+        (role_code, role_name) 
+    values
+        (?, ?)
+Hibernate: 
+    select
+        u1_0.user_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.role_id,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    insert 
+    into
+        users
+        (created_at, email, name, password, role_id, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        u1_0.user_id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.role_id,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    insert 
+    into
+        users
+        (created_at, email, name, password, role_id, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        count(*) 
+    from
+        project p1_0
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project
+        (applicant_count, budget, client_id, created_at, deadline, description, employment_type, expected_days, meeting_region_text, planning_status, title, updated_at, work_description) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        project_skill
+        (project_id, skill_name) 
+    values
+        (?, ?)
+========== 더미 데이터 입력 완료 ==========
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 8.14.5</a> at 2026. 6. 18. 오후 8:09:12</p>
+</div>
+</div>
+</body>
+</html>
